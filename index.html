@@ -26,7 +26,7 @@
 <body>
 <main>
   <h1>Ink Puzzle: Save the Mouse</h1>
-  <p class="muted">Privacy Policy · Chính sách quyền riêng tư<br>Package: <code>com.classbk.inklimit</code> · Effective / Hiệu lực: 18 Dec 2026</p>
+  <p class="muted">Privacy Policy · Chính sách quyền riêng tư<br>Android: <code>com.classbk.inklimit</code> · iOS: <code>com.classbk.inklimit.ios</code> · Effective / Hiệu lực: 23 Dec 2026</p>
   <nav><a href="#en">English</a><a href="#vi">Tiếng Việt</a></nav>
 
   <section id="en" lang="en">
@@ -40,19 +40,20 @@
     <table>
       <thead><tr><th>Service</th><th>Data</th><th>Purpose</th></tr></thead>
       <tbody>
-        <tr><td><strong>Google AdMob</strong> (with Google User Messaging Platform)</td><td>Advertising ID, IP address, device and app information, ad interactions</td><td>Showing interstitial ads between levels and optional rewarded video ads for hints; frequency capping; fraud prevention; personalized ads only where you consent</td></tr>
+        <tr><td><strong>Google AdMob</strong> (with Google User Messaging Platform)</td><td>Advertising identifier (Android Advertising ID; on iOS the IDFA only if you allow tracking), IP address, device and app information, ad interactions</td><td>Showing interstitial ads between levels and optional rewarded video ads for hints; frequency capping; fraud prevention; personalized ads only where you consent</td></tr>
         <tr><td><strong>Google Analytics for Firebase</strong></td><td>App-instance ID, gameplay events (e.g. level started/completed/failed, ink used, stars, hints used, ads shown), device model, OS version, country, app version</td><td>Understanding which levels are too hard or too easy so we can balance them and improve the game</td></tr>
-        <tr><td><strong>Google Play Billing</strong></td><td>Purchase record (handled by Google; we never see your payment details)</td><td>Processing the optional “Remove ads” purchase and restoring it</td></tr>
+        <tr><td><strong>Google Play Billing</strong> (Android only)</td><td>Purchase record (handled by Google; we never see your payment details)</td><td>Processing the optional “Remove ads” purchase and restoring it. The iOS version has no in-app purchases.</td></tr>
       </tbody>
     </table>
-    <p>These services are provided by Google and process data under their own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+    <p>These services are provided by Google and process data under their own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>. On iOS, the App is distributed through Apple’s App Store: <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
 
     <h3>3. Consent and your choices</h3>
     <ul>
       <li>Where required by law (for example in the EEA, UK and Switzerland), the App asks for your consent through Google’s consent form before personalized ads are shown. You can change your choice at any time in <em>Settings → Privacy options</em> inside the App.</li>
       <li>You can reset or delete your Advertising ID, or opt out of personalized ads, in your Android device settings (<em>Settings → Google → Ads</em>).</li>
+      <li>On iOS, the App asks for permission to track (App Tracking Transparency). If you decline, ads are still shown but are not personalized using the IDFA. You can change this in <em>iOS Settings → Privacy &amp; Security → Tracking</em>.</li>
       <li>Rewarded video ads are always optional: you choose whether to watch one to get extra hints.</li>
-      <li>Buying “Remove ads” turns off the ads shown between levels.</li>
+      <li>On Android, buying “Remove ads” turns off the ads shown between levels.</li>
     </ul>
 
     <h3>4. Sharing and selling</h3>
@@ -68,7 +69,7 @@
     <p>We may update this policy. The updated version will be posted on this page with a new effective date.</p>
 
     <h3>8. Contact</h3>
-    <p>Questions or requests: please open an issue at <a href="https://github.com/luckybk93/ink-limit-privacy/issues">github.com/luckybk93/ink-limit-privacy/issues</a>, or use the developer contact shown on the App’s Google Play page.</p>
+    <p>Questions or requests: please open an issue at <a href="https://github.com/luckybk93/ink-limit-privacy/issues">github.com/luckybk93/ink-limit-privacy/issues</a>, or use the developer contact shown on the App’s Google Play or App Store page.</p>
   </section>
 
   <section id="vi" lang="vi">
@@ -82,19 +83,20 @@
     <table>
       <thead><tr><th>Dịch vụ</th><th>Dữ liệu</th><th>Mục đích</th></tr></thead>
       <tbody>
-        <tr><td><strong>Google AdMob</strong> (kèm Google User Messaging Platform)</td><td>Mã nhận dạng quảng cáo, địa chỉ IP, thông tin thiết bị và ứng dụng, tương tác với quảng cáo</td><td>Hiển thị quảng cáo toàn màn hình giữa các màn và quảng cáo video có thưởng (tự chọn) để lấy gợi ý; giới hạn tần suất; chống gian lận; quảng cáo cá nhân hoá chỉ khi bạn đồng ý</td></tr>
+        <tr><td><strong>Google AdMob</strong> (kèm Google User Messaging Platform)</td><td>Mã nhận dạng quảng cáo (Android Advertising ID; trên iOS là IDFA, chỉ khi bạn cho phép theo dõi), địa chỉ IP, thông tin thiết bị và ứng dụng, tương tác với quảng cáo</td><td>Hiển thị quảng cáo toàn màn hình giữa các màn và quảng cáo video có thưởng (tự chọn) để lấy gợi ý; giới hạn tần suất; chống gian lận; quảng cáo cá nhân hoá chỉ khi bạn đồng ý</td></tr>
         <tr><td><strong>Google Analytics for Firebase</strong></td><td>Mã phiên bản cài đặt ứng dụng, sự kiện chơi (bắt đầu/thắng/thua màn, lượng mực, số sao, dùng gợi ý, quảng cáo đã hiện), dòng máy, phiên bản hệ điều hành, quốc gia, phiên bản ứng dụng</td><td>Biết màn nào quá khó hay quá dễ để cân chỉnh và cải thiện trò chơi</td></tr>
-        <tr><td><strong>Google Play Billing</strong></td><td>Bản ghi giao dịch (do Google xử lý; chúng tôi không thấy thông tin thanh toán của bạn)</td><td>Xử lý gói mua tuỳ chọn “Gỡ quảng cáo” và khôi phục gói đã mua</td></tr>
+        <tr><td><strong>Google Play Billing</strong> (chỉ Android)</td><td>Bản ghi giao dịch (do Google xử lý; chúng tôi không thấy thông tin thanh toán của bạn)</td><td>Xử lý gói mua tuỳ chọn “Gỡ quảng cáo” và khôi phục gói đã mua. Bản iOS không có mua trong ứng dụng.</td></tr>
       </tbody>
     </table>
-    <p>Các dịch vụ trên do Google cung cấp và xử lý dữ liệu theo chính sách riêng: <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ ứng dụng dùng dịch vụ của Google</a>, <a href="https://firebase.google.com/support/privacy">Quyền riêng tư Firebase</a>.</p>
+    <p>Các dịch vụ trên do Google cung cấp và xử lý dữ liệu theo chính sách riêng: <a href="https://policies.google.com/privacy?hl=vi">Chính sách quyền riêng tư của Google</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=vi">Cách Google sử dụng thông tin từ ứng dụng dùng dịch vụ của Google</a>, <a href="https://firebase.google.com/support/privacy">Quyền riêng tư Firebase</a>. Trên iOS, Ứng dụng được phân phối qua App Store của Apple: <a href="https://www.apple.com/vn/legal/privacy/">Chính sách quyền riêng tư của Apple</a>.</p>
 
     <h3>3. Sự đồng ý và lựa chọn của bạn</h3>
     <ul>
       <li>Ở nơi luật yêu cầu (ví dụ EEA, Anh, Thuỵ Sĩ), Ứng dụng hỏi ý bạn qua biểu mẫu đồng ý của Google trước khi hiện quảng cáo cá nhân hoá. Bạn có thể đổi lựa chọn bất cứ lúc nào ở <em>Cài đặt → Tuỳ chọn quyền riêng tư</em> trong Ứng dụng.</li>
       <li>Bạn có thể đặt lại hoặc xoá Mã nhận dạng quảng cáo, hoặc tắt quảng cáo cá nhân hoá, trong cài đặt Android (<em>Cài đặt → Google → Quảng cáo</em>).</li>
+      <li>Trên iOS, Ứng dụng hỏi quyền theo dõi (App Tracking Transparency). Nếu bạn từ chối, quảng cáo vẫn hiển thị nhưng không cá nhân hoá bằng IDFA. Bạn có thể đổi trong <em>Cài đặt iOS → Quyền riêng tư &amp; Bảo mật → Theo dõi</em>.</li>
       <li>Quảng cáo video có thưởng luôn là tuỳ chọn: bạn tự quyết có xem để lấy thêm gợi ý hay không.</li>
-      <li>Mua “Gỡ quảng cáo” sẽ tắt quảng cáo giữa các màn.</li>
+      <li>Trên Android, mua “Gỡ quảng cáo” sẽ tắt quảng cáo giữa các màn.</li>
     </ul>
 
     <h3>4. Chia sẻ và bán dữ liệu</h3>
@@ -110,9 +112,7 @@
     <p>Chúng tôi có thể cập nhật chính sách này. Bản cập nhật sẽ đăng trên trang này kèm ngày hiệu lực mới.</p>
 
     <h3>8. Liên hệ</h3>
-    <p>Câu hỏi hoặc yêu cầu: tạo issue tại <a href="https://github.com/luckybk93/ink-limit-privacy/issues">github.com/luckybk93/ink-limit-privacy/issues</a>, hoặc dùng thông tin liên hệ nhà phát triển trên trang Google Play của Ứng dụng.</p>
-  </section>
-    <p>Câu hỏi hoặc yêu cầu: tạo issue tại <a href="https://github.com/luckybk93/greedy-goose-privacy/issues">github.com/luckybk93/greedy-goose-privacy/issues</a>, hoặc dùng thông tin liên hệ nhà phát triển trên trang Google Play của Ứng dụng.</p>
+    <p>Câu hỏi hoặc yêu cầu: tạo issue tại <a href="https://github.com/luckybk93/ink-limit-privacy/issues">github.com/luckybk93/ink-limit-privacy/issues</a>, hoặc dùng thông tin liên hệ nhà phát triển trên trang Google Play hay App Store của Ứng dụng.</p>
   </section>
 </main>
 </body>
